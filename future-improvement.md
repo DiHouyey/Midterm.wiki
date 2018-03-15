@@ -1,0 +1,1 @@
+This project can control a car by these mmotors and ICs. Which means I can add two more motors in the future and try to control this car on my phone with bluetooth.
