@@ -2,4 +2,5 @@
 
 [Chips](https://github.com/DiHouyey/Midterm/wiki/Chips)
 
+[How does this project work](https://github.com/DiHouyey/Midterm/wiki/How-does-this-project-work%3F)
 
