@@ -6,4 +6,5 @@
 
 [Problems](https://github.com/DiHouyey/Midterm/wiki/Problems)
 
+[Future Improvement](https://github.com/DiHouyey/Midterm/wiki/Future-Improvement)
 
