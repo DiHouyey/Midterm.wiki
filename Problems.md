@@ -1,0 +1,1 @@
+I tried to use my phone to control the motors with bluetooth. However I can not find any signal of HC-05 on my iPhone. So I also bought HC-06 and HM-10. HM-10 has the same problem with HC-05, and HC-06 is still on the way. 
