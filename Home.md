@@ -8,3 +8,5 @@
 
 [Future Improvement](https://github.com/DiHouyey/Midterm/wiki/Future-Improvement)
 
+[Reference](https://github.com/DiHouyey/Midterm/wiki/Reference)
+
